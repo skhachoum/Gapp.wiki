@@ -1,7 +1,7 @@
 # ScreenCaptures
 
 
-![](https://github.com/skhachoum/Gapp/blob/master/src/assets/imgs/1.png)
+![](https://github.com/skhachoum/Gapp/blob/master/src/assets/imgs/1.png =250x450)
 
 ![](https://github.com/skhachoum/Gapp/blob/master/src/assets/imgs/2.png)
 
